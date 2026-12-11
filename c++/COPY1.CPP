@@ -7,7 +7,7 @@ class myclass
   myclass()
   {
     a=45;
-    cout<<"============";
+    cout<<"=-=-=-=-=-=";
   }
   myclass(myclass &m)
    {

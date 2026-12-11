@@ -17,8 +17,5 @@ void main()
     printf("\ntotal = %d\n",total);
     printf("multi = %d\n",multi);
 
-
-
-
   getch();
 }

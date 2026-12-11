@@ -2,7 +2,7 @@
 #include<conio.h>
 class demo
 {
-  protected:
+  public:
   int a;
 };
 class child:public demo

@@ -10,7 +10,7 @@ void main()
     do
     {
       printf("\n%d*%d=%d",n,i,n*i);
-      i+=1;
+      i++;
     }
     while(i<=10);
 

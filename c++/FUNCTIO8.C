@@ -19,7 +19,7 @@ void main()
    store = mysum(p,q);
    printf("\nsum ==> %d,%d",store,store*10);
 
-   printf("\n ==> %d",store+10);
+   printf("\n==> %d",store+10);
 
   getch();
 }

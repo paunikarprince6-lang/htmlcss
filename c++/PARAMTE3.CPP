@@ -1,5 +1,6 @@
 #include<iostream.h>
 #include<conio.h>
+class myclass
 {
   public:
   myclass()
@@ -12,7 +13,7 @@
   }
   myclass(int b,int c)
   {
-    cout<<"\n==============3";
+    cout<<"\n=============3";
   }
 };
 void main()

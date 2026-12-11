@@ -13,7 +13,8 @@ void main()
 {
   clrscr();
   myclass m;
-  m.myfunction(12,23);
+  m.myfunction(120,
+  23);
 
   getch();
 }

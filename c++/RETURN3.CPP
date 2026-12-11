@@ -17,7 +17,7 @@ void main()
   int st;
   clrscr();
   myclass m;
-  st = m.myfunction(120,23);
+  st = m.myfunction(1200,2300);
   cout<<"\n"<<st;
 
   getch();

@@ -28,7 +28,7 @@ void main()
 	 {
 	   printf("%d no. repeat %d times\n",a[i],count);
 	 }
-       }
+      }
 
    getch();
 }

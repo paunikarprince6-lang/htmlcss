@@ -2,7 +2,7 @@
 #include<conio.h>
 void main()
 {
-   int a[10],i,n,total=0,min,max;
+   int a[5],i,n,total=0,max=5;
    clrscr();
 
    printf("enter n;-");
@@ -13,17 +13,14 @@ void main()
      printf("a[%d] = ",i);
      scanf("%d",&a[i]);
      total = total + a[i];
-   }
-   printf("\nsum == %d",total);
 
-   if(a[0] > a[10])
-   {
-     printf("\na max");
+     if(max < a[i])
+     {
+       max=a[i];
+     }
    }
-   else
-   {
-     printf("\nb max");
-   }
+  // printf("\nmin == %d",min);
+   printf("\nmax == %d",max);
 
   getch();
 }

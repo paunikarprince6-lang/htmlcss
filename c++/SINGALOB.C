@@ -8,8 +8,8 @@ struct mydemo
 void main()
 {
    struct mydemo m;
-   m.a=23;
-   m.b=9.9;
+   m.a=66;
+   m.b=66;
    clrscr();
 
    printf("%d",m.a);

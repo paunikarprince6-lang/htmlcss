@@ -20,6 +20,5 @@ void main()
     mytable(5);
     mytable(10);
 
-
    getch();
 }

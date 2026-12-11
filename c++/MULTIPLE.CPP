@@ -10,7 +10,7 @@ class b
   public:
   int c,d;
 };
-class c: public a, public b
+class demo: public a, public b
 {
   public:
   int d;
@@ -21,15 +21,6 @@ class c: public a, public b
     cout<<"hello => b ="<<b<<endl;
     cout<<"hello => c ="<<b<<endl;
     cout<<"hello => d ="<<d<<endl;
-  }
-};
-class demo: public c
-{
-  public:
-  int c;
-  void hello()
-  {
-    cout<<"hello";
   }
 };
 void main()

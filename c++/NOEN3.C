@@ -17,7 +17,7 @@ void main()
    }
    if(sum == neon)
    {
-     printf(" its neon");
+     printf("itsneon");
    }
    else
    {

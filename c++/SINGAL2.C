@@ -10,6 +10,7 @@ void main()
   struct mydemo m[100];
   clrscr();
 
+
   printf("enter n = ");
   scanf("%d",&n);
 

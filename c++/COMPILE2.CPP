@@ -7,7 +7,7 @@ class demo
   {
     cout<<a+b;
   }
-  void sum(int a, int b, intc)
+  void sum(int a, int b, int c)
   {
     cout<<a+b+c;
   }

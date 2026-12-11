@@ -2,17 +2,12 @@
 #include<conio.h>
 void main()
 {
-    int i;
+    int i=8;
     clrscr();
-    for(i=1;i<=10;i++)
+    for(i=5;i<=10;i++)
     {
        printf("\nhello%d",i);
     }
-
-
-
-
-
 
 
 

@@ -16,7 +16,7 @@ void main()
 {
   clrscr();
   myclass m;
-  m.mymsg(m);
+  m.mymsg();
 
   getch();
 }

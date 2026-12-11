@@ -1,19 +1,18 @@
-
 #include<stdio.h>
 #include<conio.h>
-void temp(int*a)
+void temp(int a)
 {
-  *a=120;
-  printf("temp->%d\n",*a);
+  a=120;
+  printf("temp->%d\n",a);
 }
 void main()
 {
-   int a=10;
+   int p=10;
    clrscr();
 
-   temp(&a);
+   temp(p);
 
-   printf("main -> a = %d\n",a);
+   printf("main -> a = %d\n",p);
 
   getch();
 }

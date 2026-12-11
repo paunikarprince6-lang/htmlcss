@@ -2,11 +2,11 @@
 #include<conio.h>
 void main()
 {
-    int n,rev=0,rem,orignal;
+    int n,rev=0,rem,original;
     clrscr();
     printf("enter no = ");
     scanf("%d",&n);
-    orignal = n;
+    original = n;
 
     while(n>0)
     {
@@ -15,7 +15,7 @@ void main()
        n = n/10;
     }
     printf("reverse =  %d",rev);
-    if(orignal == rev)
+    if(original == rev)
     {
       printf("\nyes");
     }

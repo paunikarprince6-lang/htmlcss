@@ -2,11 +2,11 @@
 #include<conio.h>
 void main()
 {
-    int a[5],n,i;
+    int a[5],j,i,count;
     clrscr();
 
     printf("enter no:- ");
-    scanf("%d",&n);
+    scanf("%d",&j);
 
     for(i=0; i<5; i++)
     {
@@ -15,12 +15,18 @@ void main()
     }
     for(i=0; i<5; i++)
     {
-      for(n=i+1; n<5; n++)
+      count = 1;
+
+      for(j=i+1; j<5; j++)
       {
-	if(a[i] == a[n])
+	if(a[i] == a[j])
 	{
-	 printf("%d no. repeat time",a[i] );
+	  count++;
 	}
+      }
+      if(count > 1)
+      {
+	printf("%d no. repeat %d times\n",a[i],count);
       }
     }
 

@@ -7,11 +7,11 @@ void main()
 
    for(i=1; i<=10; i++)
    {
-     if(i<=5)
+     if(i==5)
      {
 	continue;
      }
-     printf("%d",i);
+     printf("\n%d",i);
    }
 
   getch();

@@ -2,14 +2,14 @@
 #include<conio.h>
 void main()
 {
-    int i=1;
-    clrscr();
-    while(i<=10)
-    {
-       printf("\nhello %d",i);
-       i++;
-    }
-
+   int i=10;
+   clrscr();
+   do
+   {
+      printf("\nhello %d",i);
+     i--;
+   }
+   while(i>=1);
 
  getch();
 }

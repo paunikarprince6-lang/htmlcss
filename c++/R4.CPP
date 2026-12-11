@@ -10,8 +10,8 @@ void main()
   cout<<"enter b = ";
   cin>>b;
 
- // cout<<"a<b";
-    cout<<"a>b";
+ //cout<<"a<b";
+   cout<<"a>b";
 
   getch();
 }
