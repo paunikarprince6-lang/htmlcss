@@ -16,8 +16,5 @@ void main()
     }
     printf("\nanswer=%d",f);
 
-
-
-
   getch();
 }
