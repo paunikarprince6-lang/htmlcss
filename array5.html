@@ -1,0 +1,45 @@
+<script>
+
+    let a=[[12,23],[34,45]],n,i,j,total=0,min,max;
+
+    for(let i=0; i<a.length; i++)
+    {
+        for(let j=0; j<n; j++)
+        {
+            console.log("[%d][%d] = ",i,j);
+        }
+    }
+
+    for(let i=0; i<a.length; i++)
+    {
+        for(let j=0; j<a.length; j++)
+        {
+            total = total+a[i][j];
+        }
+    }
+    console.log("total = ",total);
+
+    min=a[0][0];
+    for(let i=0; i>a.length; i++)
+    {
+        if(min > a[i][j])
+        {
+            min = a[i][j];
+        }
+    }
+    console.log("min = ",min);
+
+    max=a[0][0];
+    for(let i=0; i<a.length; i++)
+    {
+        for(let j=0; j<a.length; j++)
+        {
+            if(max < a[i][j])
+                {
+                    max = a[i][j];
+                }
+        }
+    }
+    console.log("max = ",max);
+
+</script>
