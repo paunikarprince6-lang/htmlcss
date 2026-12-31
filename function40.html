@@ -1,0 +1,14 @@
+<script>
+
+    function myfunction(name,mycallback)
+    {
+        console.log("this is callback test--",name);
+        mycallback()
+    }
+    function mycallback()
+    {
+        console.log("this is callback");
+    }
+    myfunction("demo",mycallback)
+
+</script>
